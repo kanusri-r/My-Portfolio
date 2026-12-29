@@ -1,17 +1,166 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
 body {
-    background-color: lightblue;
-    font-family: Arial;
+    font-family: Arial, sans-serif;
+    background: #f5f7fb;
+    color: #263248;
+    line-height: 1.7;
+}
+
+header {
+    background: #172554;
+    padding: 18px 8%;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    color: white;
+    font-size: 26px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 14px;
+}
+
+.nav-links a:hover {
+    color: #60a5fa;
+}
+
+.hero {
+    text-align: center;
+    padding: 110px 20px;
+    background: #172554;
+    color: white;
+}
+
+.welcome {
+    color: #93c5fd;
+    letter-spacing: 3px;
+    font-size: 13px;
+}
+
+.hero h1 {
+    font-size: 46px;
+    margin: 15px 0;
+}
+
+.hero h1 span {
+    color: #60a5fa;
+}
+
+.hero h2 {
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    max-width: 550px;
+    margin: 0 auto 25px;
+}
+
+.btn {
+    display: inline-block;
+    background: #2563eb;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+    margin-top: 15px;
+}
+
+.btn:hover {
+    background: #1d4ed8;
+}
+
+.section {
+    max-width: 900px;
+    margin: 35px auto;
+    padding: 40px 30px;
+    background: white;
+    border-radius: 12px;
     text-align: center;
 }
 
-h1 {
-    color: darkblue;
+.section h2 {
+    color: #172554;
+    margin-bottom: 20px;
+    font-size: 28px;
 }
 
-h2 {
-    color: purple;
+.section > p {
+    max-width: 700px;
+    margin: auto;
 }
 
-p {
-    font-size: 18px;
+.skills {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.skills span {
+    background: #dbeafe;
+    color: #1e40af;
+    padding: 12px 25px;
+    border-radius: 7px;
+    font-weight: bold;
+}
+
+.education-card {
+    background: #f1f5f9;
+    padding: 25px;
+    border-radius: 8px;
+}
+
+.education-card h3 {
+    color: #2563eb;
+    margin-bottom: 10px;
+}
+
+footer {
+    background: #172554;
+    color: white;
+    text-align: center;
+    padding: 22px;
+    margin-top: 40px;
+}
+
+@media (max-width: 600px) {
+    nav {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .nav-links {
+        text-align: center;
+    }
+
+    .nav-links a {
+        display: inline-block;
+        margin: 5px;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .section {
+        margin: 20px 12px;
+        padding: 30px 18px;
+    }
 }
